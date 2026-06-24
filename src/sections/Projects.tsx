@@ -20,6 +20,13 @@ const projects = [
         description: "Pagina web que muestra la proxima pelicula de Marvel, consumiendo una Api, desarrollado con PHP, HTML, CSS y JavaScript.",
         image: "/Marvel.png",
         repo: "https://github.com/DiegoA2508/Curso---PHP",
+    },
+    {
+        title:"IA Insight",
+        description: "Proyecto freelance, una pagina donde se encuentra informacion sobre la inteligencia artificial, desarrollado con HTML, CSS y JavaScript.",
+        image: "/IA.png",
+        repo: "https://github.com/DiegoA2508/IA_Insight",
+        demo: "https://iainsight.tech/"
     }
 ];
 
